@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Luis Delatorre | Portafolio</title>
+<meta name="claude:search" content="Portafolio de Luis Delatorre, desarrollador JavaScript y creador para Roblox, con formación en análisis de datos y ciberseguridad. Página oscura con acentos ámbar, inspirada en las luces nocturnas de una ciudad.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Figtree:wght@400;600&display=swap">
+<style>
+:root{color-scheme:dark;--noche:#0c1324;--panel:#162038;--luz:#eef2fa;--tenue:#a7b2ca;--sodio:#ffb547;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+*{box-sizing:inherit;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--noche);color:var(--luz);font:17px/1.6 Figtree,system-ui,sans-serif}
+main{max-width:960px;margin:auto;padding:24px 20px}
+h1,h2{font-family:'Bricolage Grotesque',Figtree,sans-serif;line-height:1.02}
+h1{font-size:clamp(3rem,13vw,6rem)}
+h2{font-size:2rem;margin-bottom:20px}
+.hero{display:grid;gap:32px;align-items:center}
+@media(min-width:720px){.hero{grid-template-columns:1.2fr 1fr}}
+.hero img{width:100%;max-width:380px;display:block;margin:auto;border-radius:200px 200px 12px 12px;border-bottom:6px solid var(--sodio)}
+.hero p{color:var(--tenue);font-size:1.15rem;margin:16px 0 24px;max-width:34ch}
+.fila a{color:var(--luz);overflow-wrap:anywhere}
+a.btn{display:inline-block;background:var(--sodio);color:var(--noche);font-weight:600;text-decoration:none;padding:12px 22px;border-radius:8px}
+a:focus-visible{outline:3px solid var(--luz);outline-offset:3px}
+section{padding-top:64px}
+.fila{border-top:1px solid #33415f;padding:18px 0}
+.fila strong{display:block;color:var(--sodio);font-size:1.2rem}
+.chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0}
+.chips li{background:var(--panel);padding:8px 14px;border-radius:6px}
+footer{padding-top:64px;color:var(--tenue)}
+</style>
+</head>
+<body>
+<main>
+<header class="hero">
+  <div>
+    <h1>Luis Delatorre</h1>
+    <p>Desarrollador con 3 años de experiencia. Programo en JavaScript, analizo datos y cuido la seguridad de lo que construyo.</p>
+    <a class="btn" href="#contacto">Contactarme</a>
+  </div>
+  <img src="foto.jpg" alt="Luis Delatorre sonriendo en un mirador, con las luces de la ciudad de fondo">
+</header>
+
+<section>
+  <h2>Formación</h2>
+  <div class="fila"><strong>Programador especializado en JavaScript</strong>Desarrollo de aplicaciones y sitios web interactivos.</div>
+  <div class="fila"><strong>Analista de datos</strong>Organización e interpretación de datos para tomar mejores decisiones.</div>
+  <div class="fila"><strong>Ciberseguridad, nivel junior</strong>Fundamentos para proteger sistemas e información.</div>
+</section>
+
+<section>
+  <h2>Habilidades</h2>
+  <ul class="chips"><li>JavaScript</li><li>Desarrollo web</li><li>Análisis de datos</li><li>Ciberseguridad</li><li>Objetos de Roblox</li><li>Liveries para ER:LC</li><li>Uniformes para ER:LC</li></ul>
+</section>
+
+<section>
+  <h2>Creación para Roblox</h2>
+  <div class="fila"><strong>Objetos de Roblox</strong>Developer especializado en la creación de objetos.</div>
+  <div class="fila"><strong>Liveries</strong>Diseños personalizados para vehículos de ER:LC.</div>
+  <div class="fila"><strong>Uniformes</strong>Uniformes personalizados para ER:LC.</div>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+  <div class="fila"><strong>Correo</strong><a href="mailto:velixdev01@gmail.com">velixdev01@gmail.com</a></div>
+  <div class="fila"><strong>WhatsApp empresarial</strong><a href="https://wa.me/573017426745" target="_blank" rel="noopener">+57 301 742 6745</a></div>
+</section>
+
+<footer>© 2026 Luis Delatorre</footer>
+</main>
+</body>
+</html>
